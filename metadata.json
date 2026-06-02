@@ -1,0 +1,6 @@
+{
+  "name": "KaleidoPlayer",
+  "description": "Minimalist digital audio player with immersive kaleidoscope visualizers, smart playlists, sleep timer, high-fidelity format playback, and integrated equalizer.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
